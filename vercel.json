@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/api/health", "destination": "/static-api/health.json" },
+    { "source": "/api/overview", "destination": "/static-api/overview.json" },
+    { "source": "/api/registry", "destination": "/static-api/registry.json" },
+    { "source": "/api/archetypes", "destination": "/static-api/archetypes.json" },
+    { "source": "/api/assets", "destination": "/static-api/assets.json" },
+    { "source": "/api/packs/(.*)", "destination": "/static-api/packs/$1.json" }
+  ]
+}
